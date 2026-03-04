@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="tourismt.css">
+</head>
+<body>
+
+<!--  CSS Part  -->
+
+<style>
+
+
+div nav a:hover{
+
+font-size: 30px;
+font-weight: bold;
+color: rgb(25, 13, 43);
+}
+
+
+
+
+#hh1 {
+ 
+ position: absolute;
+ z-index: 2;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ width: 98%;
+ height: 80%;
+ color: antiquewhite;
+ animation-name: hh1;
+ animation-duration: 2s;
+ animation-iteration-count: 1;
+ animation-fill-mode: forwards;
+
+}
+ 
+@keyframes hh1{
+
+from{
+
+height: 100%;
+opacity: 0%;
+}
+
+to{
+
+height: 30%;
+opacity: 100%;
+
+}
+
+}
+
+
+#vid1{
+
+width: 100%;
+border-radius: 10px;
+position: relative;
+z-index: 1;
+
+}
+
+#hr1{
+
+position: relative;
+color: antiquewhite;
+border: 2px solid antiquewhite;
+z-index: 3;
+top: 67px;
+}
+
+
+#hbtn{
+
+position: fixed;
+bottom: 10px;
+right: 20px;
+z-index:5;
+text-decoration: none;
+color: antiquewhite;
+background-color: black;
+padding: 5px;
+border: 3px solid antiquewhite;
+border-radius: 8px;
+font-weight: bolder;
+
+}
+
+
+#hh2{
+
+width: 100%;
+display: flex;
+justify-content: center;
+margin-top: 200px;
+word-spacing: 20px;
+font-size: 40px;
+animation-name: hh2;
+animation-duration: 3s;
+animation-fill-mode: forwards;
+animation-iteration-count: 1;
+
+}
+
+
+@keyframes hh2{
+
+
+from{
+
+opacity: 0%;
+
+}
+
+to{
+
+opacity: 100%;
+
+}
+
+}
+
+
+
+
+
+
+.div1{
+
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+width: 100%;
+
+
+}
+
+.div1 video{
+
+margin-top: 30px;
+width: 80%;
+border-radius: 10px;
+position: relative;
+
+}
+
+.div1 h1{
+
+position: absolute;
+bottom: 5%;
+font-size: 40px;
+padding: 10px 60px 10px 60px;
+border-radius: 30px;
+transition: 0.4s ease;
+
+
+}
+
+
+#wildlife{
+
+background-color:rgba(163, 82, 2, 0.5);
+color:antiquewhite;
+
+}
+
+
+#wildlife:hover{
+
+background-color:rgba(163, 82, 2, 1.0);
+
+}
+
+
+
+
+#architecture{
+
+background-color: rgba(105, 105, 105, 0.5); 
+color: antiquewhite;
+
+
+}
+
+
+#architecture:hover{
+
+background-color: rgba(105, 105, 105, 1.0); 
+
+}
+
+
+#ghats{
+
+background-color:rgba(115, 135, 72, 0.5); 
+color: antiquewhite;
+
+}
+
+
+#ghats:hover{
+
+background-color:rgba(115, 135, 72, 1.0); 
+
+}
+
+
+
+#mountains{
+
+background-color:rgba(250, 235, 215, 0.5);
+color: black;
+
+}
+
+
+#mountains:hover{
+
+background-color:rgba(250, 235, 215, 1.0);
+
+}
+
+
+#monuments{
+
+background-color:rgba(230, 171, 142, 0.5); 
+color: black;
+
+
+
+}
+
+
+#monuments:hover{
+
+background-color:rgba(230, 171, 142, 1.0); 
+
+}
+
+
+
+
+#temples{
+
+background-color:rgba(250, 176, 5, 0.5); 
+color: black
+
+
+}
+
+
+#temples:hover{
+
+
+background-color:rgba(250, 176, 5, 1.0); 
+
+
+}
+
+
+
+#spirituality{
+
+background-color:rgba(181, 153, 119, 0.5);
+color: antiquewhite;
+
+
+}
+
+
+
+#spirituality:hover{
+
+background-color:rgba(181, 153, 119, 1.0);
+
+}
+
+
+#culture{
+
+background-color:rgba(240, 196, 77, 0.5);
+color: antiquewhite;
+
+}
+
+
+#culture:hover{
+
+background-color:rgba(240, 196, 77, 1.0);
+
+}
+
+</style>
+
+
+<hr id="hr1" style="width: 80%; margin-right: 0px;">
+
+<div>
+
+    <nav>
+        
+    <a href = "homet.html">Home</a>
+    <a href = "exploret.html">Explore</a>
+    <a href = "experiencet.html">Experiences</a>
+    <a href = "blogst.html">Blogs</a>
+    <a href = "plan-tript.html">Plan Trip</a>
+    <a href = "contactt.html">Contact</a>
+
+    </nav>
+
+
+</div>
+
+
+
+<h1 id="hh1">WELCOME TO INDIA</h1>
+
+
+    
+
+
+<div>
+
+    <video id="vid1" autoplay muted loop>
+        
+        <source src="videos/india.mp4" type="video/mp4">
+
+    </video>
+
+</div>
+
+
+<h1 id="hh2">CHOOSE YOUR INTEREST</h1>
+
+<a id="hbtn" href="homet.html">Return to home</a>
+
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/tiger.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="wildlife">WILDLIFE</h1>    
+
+
+</div>
+
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/cavet.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="architecture">ARCHITECTURE</h1>    
+
+</div>
+
+
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/ghatt1.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="ghats">GHATS</h1>    
+
+</div>
+
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/snowmt.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="mountains">MOUNTAINS</h1>    
+
+</div>
+
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/taj.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="monuments">MONUMENTS</h1>    
+
+</div>
+
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/goldent.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="temples">TEMPLES</h1>    
+
+</div>
+
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/aarti1.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="spirituality">SPIRITUALITY</h1>    
+
+</div>
+
+
+<div class="div1">
+    
+<video autoplay muted loop>
+    
+<source src="videos/culture1.mp4" type="video/mp4">
+
+</video>
+
+<h1 id="culture">CULTURE</h1>    
+
+</div>
+
+
+</body>
+</html>
+
+
+
+
+
+

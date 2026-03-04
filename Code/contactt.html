@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="tourismt.css">
+</head>
+
+
+
+<style>
+    
+
+nav a {
+
+font-weight: bolder;
+color: antiquewhite;
+transition: 0.1s ease;
+
+}
+
+nav a:hover{
+
+font-size: 25px;
+
+
+}
+
+#div1{
+
+width: 100%;
+height: 260px;
+background-color: rgb(77, 12, 6);
+
+}
+
+
+#hr2{
+
+color: antiquewhite;
+border: 2px solid antiquewhite;
+position: relative;
+top: 67px;
+width: 100%;
+box-sizing: border-box;
+animation-name: hr2;
+animation-duration: 2s;
+animation-fill-mode: forwards;
+animation-iteration-count: 1;
+animation-timing-function: linear;
+
+
+}
+
+@keyframes hr2{
+
+from{
+
+width: 2%;
+
+}
+
+to{
+
+width: 100%;
+
+}
+
+
+}
+
+
+#h1{
+
+color: antiquewhite;
+font-size: 40px;
+text-align: center;
+margin-top: 120px;
+animation-name: h1;
+animation-duration: 2s;
+animation-fill-mode: forwards;
+animation-iteration-count: 1;
+}
+
+
+@keyframes h1{
+
+from{
+
+opacity: 0%;
+
+}
+
+
+to{
+
+opacity: 100%;
+
+}
+
+}
+
+
+
+#input{
+
+margin-top: 80px;
+width: 50%;
+margin-left: 50%;
+
+
+}
+
+
+#input input{
+
+
+border: 2px solid black;
+border-radius: 5px;
+
+
+
+}
+
+
+#submit{
+
+padding: 5px;
+color: black;
+font-weight: bolder;
+background-color: rgba(77, 12, 6, 0.5);
+}
+
+
+#submit:hover{
+
+color: antiquewhite;
+background-color: rgba(4, 1.0);
+font-size: 15px;
+}
+
+
+#map{
+margin-top: -535px;
+
+
+}
+
+
+
+#que{
+
+margin-top: 120px;
+margin-left: 20px;
+
+}
+
+
+
+img{
+position: absolute;
+left: 15%;
+margin-top: 120px;
+
+
+}
+
+#card {
+
+position: absolute;
+left: 43%;
+margin-top: 150px;
+padding: 20px;
+border-radius: 10px;
+background-color: rgba(77, 12, 6, 1.0);
+color: antiquewhite;
+font-weight: bolder;
+
+
+}
+
+
+
+#card a:link {
+
+
+color: white;
+
+}
+
+
+#card a:hover{
+
+
+color: blue;
+
+
+}
+
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body>
+    
+<div>
+
+    <nav>
+        
+    <a href = "homet.html">Home</a>
+    <a href = "exploret.html">Explore</a>
+    <a href = "experiencet.html">Experiences</a>
+    <a href = "blogst.html">Blogs</a>
+    <a href = "plan-tript.html">Plan Trip</a>
+    <a href = "contactt.html">Contact</a>
+
+
+    </nav>
+
+</div>
+
+
+<div id="div1">
+    
+<hr id="hr2">
+
+<h1 id="h1">CONTACT US</h1>
+</div>
+
+
+<div id="input">
+    
+
+<fieldset style="border: 2px solid black; border-radius: 5px;">
+
+
+
+
+<legend style="font-size: 35px; font-weight: bolder;">Contact</legend>
+
+
+
+
+
+<form action="submit.html" method="post">
+<input type="text" name="name" placeholder="enter name" required><br><br>
+<input type="email" name="email" placeholder="enter email" required><br><br>
+<input type="tel" name="number" placeholder="enter phone number" required><br><br>
+
+<h3>Select the issue</h3>
+<select name="Subject" style="border: 2px solid black; border-radius: 5px;">
+
+<option>General Enquiry</option>
+
+<option>Booking Support</option>
+
+<option>Destination Information</option>
+
+<option>Complaint</option>
+
+<option>Feedback</option>   
+
+</select><br><br>
+
+<textarea placeholder="Describe" name="description" cols="50" rows="10" style="border: 2px solid black; border-radius: 5px;"></textarea><br><br>
+
+<input type="submit" id="submit">
+</form>
+</fieldset>
+</div>
+
+<div id="map">
+<h1>Our Office location:-</h1>    
+    
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58688.49444233055!2d75.75602081757182!3d23.16907220204516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39637469de00ff23%3A0x7f82abdf7899d412!2sUjjain%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1772546082355!5m2!1sen!2sin" width="600" height="450" style="border:2px solid black; border-radius:10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+</div>
+
+
+<div id="que">
+    
+<h1>Frequently Asked Questions</h1>
+<h3>1. How can I book government-approved tour packages?</h3>
+<p style="margin-top:-10px; color: darkred;">You can book government-approved tour packages through the official tourism offices or authorized travel partners listed under the <a href="https://share.google/uZDAJHzhSH6UgKDhy">Ministry of Tourism</a>.
+Visit the official tourism campaign website <a href="https://share.google/8oj3l5Pa1mqDodPmC">Incredible India</a> for verified information and trusted tour operators.</p><br><br>
+
+
+<h3>2. Is the tourist helpline available 24/7?</h3>
+<p style="color: darkred;">Yes, the All India Tourist Helpline 1363 is available 24/7 to assist domestic and international tourists.
+It provides support in multiple languages for safety, travel information, and emergency guidance.</p><br><br>
+
+
+<h3>3. What should I do in case of a travel emergency?</h3>
+<p style="color: darkred;">In case of an emergency:<br>
+
+Call Tourist Helpline: 1363<br>
+
+Police: 100<br>
+
+Ambulance: 108<br>
+
+You can also contact the nearest tourism office for assistance.</p><br><br>
+
+
+
+
+<h3>4. How can I get information about travel guidelines or restrictions?</h3>
+<p style="color: darkred;">Travel guidelines, visa information, and state-wise updates are available on official government tourism platforms and state tourism websites.
+Always check updated advisories before planning your journey.</p><br><br>
+
+
+
+
+
+<h3>5. Can I modify or cancel my tour booking?</h3>
+<p style="color: darkred;">Yes, modifications and cancellations depend on the policies of the tour operator or travel agency you booked with.
+Please contact your service provider directly for details regarding refund and cancellation charges.</p><br><br>
+
+
+
+
+
+<h3>6. How can I give feedback or file a complaint?</h3>
+<p style="color: darkred;">You can submit feedback through the Contact Form on this website or reach out to the official tourism office via email or helpline.
+Your feedback helps improve tourism services across India.</p><br><br>
+
+
+
+
+<h3>7. Do I need special permits to visit certain places in India?</h3>
+<p style="color: darkred;">Yes, some areas (such as border regions or protected zones) may require special permits.
+Check with the respective state tourism department before traveling.</p>
+
+
+
+</div>
+
+<div style="margin-top: 100px;">
+<div style="position:absolute; left: 20%;"><h1>📞 Call Us</h1></div>
+<div style="position:absolute; left: 45%;"><h1>📧 Email Us</h1></div>
+<div style="position:absolute; left: 70%;"><h1>📍 Visit Us</h1></div>
+</div>
+
+
+<div id="card">
+
+
+• Organization: <a href="https://share.google/uZDAJHzhSH6UgKDhy">Ministry of Tourism</a><br><br>
+
+• Campaign: <a href="https://share.google/8oj3l5Pa1mqDodPmC">Incredible India</a><br><br>
+
+• Tourist Helpline: 1363<br><br>
+
+• Location: <a href="https://maps.app.goo.gl/oZFnqirDtZDdWuUK8">Ujjain</a>
+</div>
+
+<img src="images\tourism.jpg" width="20%"><br><br>
+
+
+
+</body>
+</html>

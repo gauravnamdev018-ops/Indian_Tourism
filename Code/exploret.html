@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore</title>
+    <link rel="stylesheet" href="tourismt.css">
+</head>
+
+<style>
+    
+div nav a{
+
+color: black;
+font-weight: bolder;
+font-size: 25px;
+transition: 0.1s ease;
+
+}
+
+
+div nav a:hover{
+
+font-size: 35px;
+
+}
+
+
+#hr2{
+
+position: relative;
+color: black;
+border: 2px solid black;
+top: 70px;
+width: 2%;
+left: 49%;
+animation-name: line;
+animation-duration:3s;
+animation-fill-mode: forwards;
+animation-iteration-count: 1;
+}
+
+
+
+@keyframes line{
+
+from{
+
+width: 2%;
+left: 49%;
+
+}
+
+to{
+
+width: 100%;
+left: 0%;
+}
+
+}
+
+
+#div1{
+
+background-image: url("images/tiger.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 4%;
+margin-top: 180px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+
+
+#a1{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(7, 79, 14, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+transition: 0.3s ease;
+}
+
+#a1:hover{
+
+background-color: rgba(7, 79, 14, 1.0);
+
+}
+
+
+
+
+
+
+
+
+#div2{
+
+background-image: url("images/rhino.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 52%;
+margin-top: -350px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+#a2{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(199, 168, 84, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+}
+
+#a2:hover{
+
+background-color: rgba(199, 168, 84, 1.0);
+
+
+}
+
+
+
+
+#div3{
+
+background-image: url("images/lion.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 4%;
+margin-top: 80px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+
+
+#a3{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(157, 166, 93, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+transition: 0.3s ease;
+}
+
+#a3:hover{
+
+background-color: rgba(157, 166, 93, 1.0);
+
+}
+
+
+
+
+
+#div4{
+
+background-image: url("images/leopard.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 52%;
+margin-top: -350px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+#a4{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(130, 114, 60, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+}
+
+#a4:hover{
+
+background-color: rgba(130, 114, 60, 1.0);
+
+
+}
+
+
+
+
+#div5{
+
+background-image: url("images/elephant.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 4%;
+margin-top: 80px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+
+
+#a5{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(157, 166, 93, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+transition: 0.3s ease;
+}
+
+#a5:hover{
+
+background-color: rgba(157, 166, 93, 1.0);
+
+}
+
+
+
+#div6{
+
+background-image: url("images/peacock.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 52%;
+margin-top: -350px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+#a6{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(8, 91, 158, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+}
+
+#a6:hover{
+
+background-color: rgba(8, 91, 158, 1.0);
+
+
+}
+
+
+
+
+#div7{
+
+background-image: url("images/golden.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 4%;
+margin-top: 80px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+
+
+#a7{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(166, 79, 3, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+transition: 0.3s ease;
+}
+
+#a7:hover{
+
+background-color: rgba(166, 79, 3, 1.0);
+
+}
+
+
+
+
+#div8{
+
+background-image: url("images/jagannath.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 52%;
+margin-top: -350px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+#a8{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(232, 12, 96, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+}
+
+#a8:hover{
+
+background-color: rgba(232, 12, 96, 1.0);
+
+
+}
+
+
+
+
+#div9{
+
+background-image: url("images/holi.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 4%;
+margin-top: 80px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+
+
+#a9{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(252, 78, 3, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+transition: 0.3s ease;
+}
+
+#a9:hover{
+
+background-color: rgba(252, 78, 3, 1.0);
+
+}
+
+
+
+#div10{
+
+background-image: url("images/diwali.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 52%;
+margin-top: -350px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+#a10{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(120, 5, 37, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+}
+
+#a10:hover{
+
+background-color: rgba(120, 5, 37, 1.0);
+
+
+}
+
+
+
+
+
+#div11{
+
+background-image: url("images/kashmir.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 4%;
+margin-top: 80px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+
+
+#a11{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(29, 140, 7, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+transition: 0.3s ease;
+}
+
+#a11:hover{
+
+background-color: rgba(29, 140, 7, 1.0);
+
+}
+
+
+
+
+#div12{
+
+background-image: url("images/mountabu.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 52%;
+margin-top: -350px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+#a12{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(37, 133, 217, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+}
+
+#a12:hover{
+
+background-color: rgba(37, 133, 217, 1.0);
+
+
+}
+
+
+
+
+#div13{
+
+background-image: url("images/fort.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 4%;
+margin-top: 80px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+
+
+#a13{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(37, 79, 33, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+transition: 0.3s ease;
+}
+
+#a13:hover{
+
+background-color: rgba(37, 79, 33, 1.0);
+
+}
+
+
+
+
+#div14{
+
+background-image: url("images/jaipur.jpg");
+background-size: cover;
+width: 550px;
+height: 350px;
+margin-left: 52%;
+margin-top: -350px;
+display: flex;
+align-items: flex-end;
+justify-content: center;
+border-radius: 10px;
+
+}
+
+#a14{
+
+text-decoration: none;
+color: antiquewhite;
+font-size: 20px;
+padding: 5px;
+background-color: rgba(219, 131, 90, 0.3);
+border: 2px solid antiquewhite;
+border-radius: 30px;
+margin: 10px;
+}
+
+#a14:hover{
+
+background-color: rgba(219, 131, 90, 1.0);
+
+
+}
+</style>
+
+
+
+
+
+<body>
+    
+<div>
+ 
+    <nav>
+         
+    <a href = "homet.html">Home</a>
+    <a href = "exploret.html">Explore</a>
+    <a href = "experiencet.html">Experiences</a>
+    <a href = "blogst.html">Blogs</a>
+    <a href = "plan-tript.html">Plan Trip</a>
+    <a href = "contactt.html">Contact</a>
+
+
+    </nav>
+
+</div>
+
+<hr id="hr2">
+
+
+
+<div id="div1">
+    <a id="a1" href="https://share.google/hVgDnOrlLl0HPXfl1">Jim Corbett National Park</a>
+</div>
+
+
+
+<div id="div2">
+    <a id="a2" href="https://share.google/NVcyP1fZ9r4bdJoOm"> Kaziranga National Park</a>
+</div>
+
+
+
+
+<div id="div3">
+    <a id="a3" href="https://share.google/DiNZQB4jsGfpI5bCI">Gir National Park</a>
+</div>
+
+
+
+
+<div id="div4">
+    <a id="a4" href="https://share.google/oPidbEQiwSoz6t5DH">Jhalana Leopard Safari Park 
+</a>
+</div>
+
+
+
+
+
+<div id="div5">
+    <a id="a5" href="https://share.google/s6tJv3m4Zyd1b8rfJ">Periyar National Park 
+</a>
+</div>
+
+
+
+
+<div id="div6">
+    <a id="a6" href="https://share.google/34QdgnfGeErZbrYge">Kanha National Park 
+</a>
+</div>
+
+
+
+<div id="div7">
+    <a id="a7" href="https://share.google/yeCU0gaIk73SP8qH4">Golden Temple Amritsar
+</a>
+</div>
+
+
+
+<div id="div8">
+    <a id="a8" href="https://share.google/bTmYCjXXkRgC1gdC3">Jagannath Rath Yatra
+</a>
+</div>
+
+
+
+
+
+<div id="div9">
+    <a id="a9" href="https://share.google/r4cbTPivSAcPijdfS">Holi Festival
+</a>
+</div>
+
+
+<div id="div10">
+    <a id="a10" href="https://share.google/10hboYqLcA5ChsJoP">Diwali Festival
+</a>
+</div>
+
+
+<div id="div11">
+    <a id="a11" href="https://share.google/IHphZrXG673g9Awr4">Kashmir
+</a>
+</div>
+
+
+
+<div id="div12">
+    <a id="a12" href="https://share.google/NJANRSNBus8G7aNEB">Mount Abu
+</a>
+</div>
+
+
+
+<div id="div13">
+    <a id="a13" href="https://share.google/cqzEhM3DyNqdCmoI7">Neemrana Fort-Palace
+</a>
+</div>
+
+
+
+
+<div id="div14">
+    <a id="a14" href="https://share.google/rtyEnpq54x4RMUQo2">Jaipur The Pink City
+</a>
+</div>
+
+
+
+
+</body>
+</html>

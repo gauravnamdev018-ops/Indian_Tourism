@@ -1,0 +1,63 @@
+*{
+
+font-family: "Bell MT", serif;
+
+}
+
+
+
+div nav a {
+
+gap: 40px;
+padding-left: 40px;
+padding-right: 40px;
+font-size: 20px;
+text-decoration: none;
+color: antiquewhite;
+font-family: "Bell MT", serif;
+
+
+}
+
+
+div nav {
+
+width:100%;
+top: 35px;
+position: absolute;
+display: flex;
+align-items: center;
+justify-content: right;
+z-index: 5;
+animation-name: nav;
+animation-duration: 2s;
+animation-iteration-count: 1;
+animation-fill-mode: forwards;
+animation-timing-function: linear;
+
+}
+
+
+
+div nav a:last-child{
+
+padding-right: 20px;
+
+
+}
+
+
+@keyframes nav{
+
+	from{
+
+     right: 0px;
+
+	}
+
+	to{
+
+		right: 170px;
+	}
+}
+
